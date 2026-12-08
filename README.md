@@ -41,10 +41,11 @@ I work at **TOTVS**, Brazil's largest ERP company, with **Protheus, RM and Fluig
 
 ## 🚀 Featured projects
 
-Together these three projects form a small ERP-style suite: an API, a web panel that consumes it, and a sales reporting automation.
+A sales portal built on TOTVS Protheus, plus three projects that together form a small ERP-style suite: an API, a web panel that consumes it, and a sales reporting automation.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [**portal-vendas-protheus**](https://github.com/FelipeRibeiro9/portal-vendas-protheus) | Sales portal for TOTVS Protheus: the sales team looks up customers and stock and creates sales orders through a TLPP REST API (ExecAuto MATA410), with an ADVPL entry point and TReport report, and an in-browser demo mode | TLPP, ADVPL, Angular, PO UI, PROBAT, Vitest |
 | [**api-pedidos-estoque**](https://github.com/FelipeRibeiro9/api-pedidos-estoque) | REST API for products, inventory and orders, built with Clean Architecture, unit tests and Swagger | C#, .NET 8, EF Core, xUnit |
 | [**painel-pedidos-web**](https://github.com/FelipeRibeiro9/painel-pedidos-web) | Inventory and order dashboard that consumes the API, with an in-browser demo mode · [**live demo**](https://feliperibeiro9.github.io/painel-pedidos-web/) | JavaScript (ES Modules), HTML, CSS |
 | [**relatorio-vendas-python**](https://github.com/FelipeRibeiro9/relatorio-vendas-python) | Reads sales CSVs, cleans the data and generates Excel and HTML reports with KPIs and charts | Python, pandas, matplotlib, pytest |
